@@ -12,169 +12,45 @@
       --bg: #F8F9FA;
       --card-bg: #FFFFFF;
       --text: #2D3436;
-      --border: #DFE6E9;
+      --border: #DEE2E6;
       --shadow: 0 4px 12px rgba(0,0,0,0.05);
     }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Noto Sans JP', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 1.5rem 1rem;
-    }
-
-    .topic-banner {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      color: white;
-      padding: 1.5rem;
-      border-radius: 12px;
-      text-align: center;
-      box-shadow: var(--shadow);
-    }
-
-    .topic-title {
-      font-size: 1.4rem;
-      font-weight: 700;
-      margin-bottom: 0.5rem;
-    }
-
-    .topic-subtitle {
-      font-size: 0.9rem;
-      opacity: 0.9;
-    }
-
-    .post {
-      background: var(--card-bg);
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      margin-top: 1.5rem;
-    }
-
-    .post-img {
-      width: 100%;
-      height: 400px;
-      background: #ddd;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.2rem;
-      color: #999;
-    }
-
-    .post-content {
-      padding: 1rem;
-    }
-
-    .post-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 0.75rem;
-    }
-
-    .user-info {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .avatar {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: #ddd;
-    }
-
-    .username {
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-
-    .timestamp {
-      font-size: 0.8rem;
-      color: #636E72;
-    }
-
-    .post-text {
-      margin-bottom: 1rem;
-      font-size: 1rem;
-      line-height: 1.5;
-    }
-
-    .post-actions {
-      display: flex;
-      gap: 1.5rem;
-      padding-top: 0.75rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .action-btn {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: none;
-      border: none;
-      color: #636E72;
-      font-size: 0.9rem;
-      cursor: pointer;
-    }
-
-    .action-btn.liked {
-      color: #E84393;
-    }
-
-    .like-count {
-      font-weight: 600;
-    }
-
-    .comments {
-      margin-top: 1rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .comment {
-      display: flex;
-      gap: 0.75rem;
-      margin-bottom: 0.75rem;
-      font-size: 0.9rem;
-    }
-
-    .comment-avatar {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: #ddd;
-      flex-shrink: 0;
-    }
-
-    .comment-body {
-      flex: 1;
-    }
-
-    .comment-user {
-      font-weight: 600;
-      margin-right: 0.5rem;
-    }
-
-    @media (max-width: 600px) {
-      .post-img {
-        height: 300px;
-      }
-    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Noto Sans JP', sans-serif; background: var(--bg); color: var(--text); line-height:1.6; }
+    .container { max-width:800px; margin:0 auto; padding:1.5rem 1rem; }
+    .topic-banner { background: linear-gradient(135deg, var(--primary), var(--accent)); color:white; padding:1.5rem; border-radius:12px; text-align:center; box-shadow:var(--shadow); margin-bottom:1.5rem; }
+    .topic-title { font-size:1.4rem; font-weight:700; margin-bottom:0.5rem; }
+    .topic-subtitle { font-size:0.9rem; opacity:0.9; }
+    .post { background: var(--card-bg); border-radius:12px; overflow:hidden; box-shadow:var(--shadow); margin-bottom:2rem; }
+    .post-img { width:100%; height:450px; background:#ddd; display:flex; align-items:center; justify-content:center; font-size:1.3rem; color:#999; }
+    .comments-wrapper { padding:1rem; }
+    .comments-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; font-size:1.1rem; font-weight:600; }
+    .sort-btn { font-size:0.9rem; color:#065fd4; cursor:pointer; display:flex; align-items:center; gap:0.3rem; }
+    .comment-input { display:flex; gap:0.75rem; padding:1rem 0; border-bottom:1px solid var(--border); margin-bottom:1.5rem; }
+    .comment-input-avatar { width:40px; height:40px; border-radius:50%; background:#ddd; flex-shrink:0; }
+    .comment-input-box { flex:1; border:none; border-bottom:2px solid #ccc; font-size:1rem; padding:0.5rem 0; background:transparent; }
+    .comment-input-box:focus { outline:none; border-bottom-color:#065fd4; }
+    .comment-input-box::placeholder { color:#606060; }
+    .comment { display:flex; gap:0.75rem; margin-bottom:1.5rem; padding-bottom:1.5rem; border-bottom:1px solid #eee; }
+    .comment:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+    .comment-avatar { width:40px; height:40px; border-radius:50%; background:#ddd; flex-shrink:0; }
+    .comment-body { flex:1; }
+    .comment-header { display:flex; align-items:center; gap:0.5rem; margin-bottom:0.3rem; }
+    .comment-user { font-weight:600; font-size:0.95rem; }
+    .comment-time { font-size:0.85rem; color:#606060; }
+    .comment-text { font-size:1rem; line-height:1.5; margin-bottom:0.5rem; }
+    .comment-actions { display:none; } /* コメント内のボタンを非表示 */
+    .post-footer { padding:1.5rem 1rem; border-top:1px solid var(--border); }
+    .post-header { display:flex; align-items:center; gap:0.75rem; margin-bottom:0.75rem; }
+    .avatar { width:48px; height:48px; border-radius:50%; background:#ddd; }
+    .username { font-weight:600; font-size:1.1rem; }
+    .timestamp { font-size:0.9rem; color:#606060; }
+    .post-text { margin:1rem 0; font-size:1.1rem; line-height:1.6; }
+    .post-actions { display:flex; gap:1.5rem; font-size:1.1rem; }
+    .action-btn { display:flex; align-items:center; gap:0.5rem; background:none; border:none; color:#606060; cursor:pointer; font-weight:500; }
+    .action-btn.liked { color:#E84393; }
+    .like-count { font-weight:600; }
+    @media (max-width:600px) { .post-img { height:300px; } }
   </style>
 </head>
 <body>
@@ -187,46 +63,77 @@
       <div class="topic-subtitle">現在のトップ投稿が次のお題になります</div>
     </div>
 
-    <!-- トップ投稿 -->
+    <!-- 投稿 -->
     <article class="post">
       <div class="post-img">AI生成画像 #1</div>
-      <div class="post-content">
-        <div class="post-header">
-          <div class="user-info">
-            <div class="avatar"></div>
-            <div>
-              <div class="username">@taro_ai</div>
-              <div class="timestamp">3分前</div>
-            </div>
-          </div>
-        </div>
-        <p class="post-text">AIが描いた未来の東京駅。浮遊する新幹線と緑のターミナル。</p>
-        
-        <div class="post-actions">
-          <button class="action-btn like-btn liked">
-            ❤️ <span class="like-count">1,284</span>
-          </button>
-          <button class="action-btn">💬 42</button>
+
+      <!-- コメントエリア -->
+      <div class="comments-wrapper">
+        <div class="comments-header">
+          <div>2,023 件のコメント</div>
+          <div class="sort-btn">並べ替え ▼</div>
         </div>
 
-        <div class="comments">
-          <div class="comment">
-            <div class="comment-avatar"></div>
-            <div class="comment-body">
-              <span class="comment-user">@hanako</span> これすごい！現実になりそう！
+        <div class="comment-input">
+          <div class="comment-input-avatar"></div>
+          <input type="text" class="comment-input-box" placeholder="コメントする..." />
+        </div>
+
+        <div class="comment">
+          <div class="comment-avatar"></div>
+          <div class="comment-body">
+            <div class="comment-header">
+              <div class="comment-user">@もちもちヨズ</div>
+              <div class="comment-time">2か月前</div>
             </div>
+            <div class="comment-text">今からMV出しても遅くないと思います</div>
           </div>
-          <div class="comment">
-            <div class="comment-avatar"></div>
-            <div class="comment-body">
-              <span class="comment-user">@jiro</span> 浮遊新幹線はいつ乗れるの？
+        </div>
+
+        <div class="comment">
+          <div class="comment-avatar"></div>
+          <div class="comment-body">
+            <div class="comment-header">
+              <div class="comment-user">@アミラーゼ三億</div>
+              <div class="comment-time">3日前</div>
             </div>
+            <div class="comment-text">は、はちじゅうい、まいかよ米津</div>
           </div>
         </div>
       </div>
-    </article>
 
+      <!-- 投稿フッター -->
+      <div class="post-footer">
+        <div class="post-header">
+          <div class="avatar"></div>
+          <div>
+            <div class="username">@taro_ai</div>
+            <div class="timestamp">3分前</div>
+          </div>
+        </div>
+
+        <p class="post-text">AIが描いた未来の東京駅。浮遊する新幹線と緑のターミナル。</p>
+
+        <div class="post-actions">
+          <button class="action-btn like-btn">
+            ❤️ <span class="like-count">1284</span>
+          </button>
+        </div>
+      </div>
+    </article>
   </div>
+
+  <script>
+    const likeBtn = document.querySelector('.like-btn');
+    const likeCount = likeBtn.querySelector('.like-count');
+    let likes = parseInt(likeCount.textContent.replace(/,/g, ''));
+    likeBtn.addEventListener('click', () => {
+      likes++;
+      likeCount.textContent = likes.toLocaleString();
+      likeBtn.classList.add('liked');
+      // ここでSupabaseやDBに保存する処理も追加可能
+    });
+  </script>
 
 </body>
 </html>
